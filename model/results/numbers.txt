@@ -1,0 +1,20 @@
+Table 1. Break-even boarding saving and related quantities
+ lambda      p*    eta    exact    eta/2    Prop1   Q_Opt   need        L  kappa slack
+   0.00   1.194  0.179    8.54%    8.96%    8.96%   31.21  1.179    3.827       0.0957
+   0.10   1.691  0.254   18.22%   12.69%   19.55%   29.29  1.279    8.200       0.0505
+   0.25   2.300  0.345   36.80%   17.25%   40.58%   27.06  1.431   16.650      -0.0903
+
+At lambda = 0:
+  p* = 1.194;  m at Opt = 1.194 (Mohring: equals p*);  m at Zero = 1.512
+  Q at Opt = 31.21, at Zero = 36.23 riders/min;  rebound at Opt = 1.179, at Zero = 1.227
+  share of time boarding x: Opt 0.208, Zero 0.242;  time cost per trip at Opt kappa = $4.55
+  value of one second of boarding per rider: Opt $0.299, Zero $0.378
+  Lemma 3 check at the exact break-even: g*Delta = 3.812 vs exact T = 3.827 $/min
+  Lemma 4 check: triangle L = 3.999 vs exact L = 3.827 $/min
+
+eta/2 vs exact (lambda = 0), selected points:
+  eta = 0.038: exact 1.90%, eta/2 1.92%, eta/2 overstates by +0.9%
+  eta = 0.160: exact 7.65%, eta/2 7.98%, eta/2 overstates by +4.3%
+  eta = 0.310: exact 14.18%, eta/2 15.51%, eta/2 overstates by +9.4%
+  eta = 0.479: exact 20.68%, eta/2 23.95%, eta/2 overstates by +15.8%
+  eta = 0.659: exact 26.72%, eta/2 32.95%, eta/2 overstates by +23.3%

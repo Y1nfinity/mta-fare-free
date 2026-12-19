@@ -1,8 +1,11 @@
-# MTA Fare-Free Bus Pilot — Empirical Parts 1–2
+# MTA Fare-Free Bus Pilot — Free vs. Fares on NYC Buses
 
-Course project analysis of New York City’s 2023–2024 fare-free bus pilot (routes B60, Bx18A/B, M116, Q4, and S46/S96).
+Course project (APMA 4903) analysis of New York City’s 2023–2024 fare-free bus pilot (routes B60, Bx18A/B, M116, Q4, and S46/S96).
 
-This repository packages the **code, processed data, tests, and writeups** for:
+**Nugget 2 (break-even condition, theory):** see [`model/`](model/). `python model/reproduce.py`
+reproduces every number and figure in the Nugget 2 write-up in about two seconds, with no data download.
+
+This repository also packages the **code, processed data, tests, and writeups** for the empirical parts:
 
 1. **Part 1** — route-level speed effects via synthetic controls (standard + ridge)
 2. **Part 2** — boarding-delay mechanism using APC × segment travel time
@@ -23,6 +26,7 @@ See `reports/PART1_RESULTS.md` and `reports/PART2_RESULTS.md`.
 ## Repository layout
 
 ```text
+model/                        # Nugget 2: break-even model (model.py, reproduce.py)
 analysis/
   config.py, socrata.py
   build_panel.py              # Part 1 panel
@@ -79,6 +83,14 @@ Use `--refresh` on the panel builders to replace the local raw cache.
 ```powershell
 python -m pytest -q
 ```
+
+Nugget 2 break-even model (theory; no data needed):
+
+```powershell
+python model/reproduce.py
+```
+
+Live demo in Colab: [open `notebooks/mta_full_demo.ipynb`](https://colab.research.google.com/github/Y1nfinity/mta-fare-free/blob/main/notebooks/mta_full_demo.ipynb).
 
 Audience EDA / slide figures (from processed CSVs; no re-estimation):
 
